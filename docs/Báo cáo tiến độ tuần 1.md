@@ -30,32 +30,13 @@ Một EC2 chạy MySQL 8.0 tự quản lý (CSDL mẫu Sakila/Employees) nằm t
 | S3 | migration-s3-767397912281, chặn public access, SSE-S3 | Lưu dump và script, không công khai. |
 ## 2. Báo cáo tiến độ tuần 1
 
-| Thành viên | Công việc | Mức độ hoàn thành | Số giờ |
+| Thành viên | Công việc thực hiện | Hoàn thành | Tổng thời gian |
 | --- | --- | --- | --- |
-| Thư | Nghiên cứu VPC và networking | 100% | 2 giờ |
-| Thư | Tạo VPC | 100% | 2 giờ |
-| Thư | Tạo 3 subnet | 100% | 2 giờ |
-| Thư | Tạo Internet Gateway | 100% | 2 giờ |
-| Thư | Tạo route tables | 100% | 2 giờ |
-| Thư | Tìm hiểu về migration strategy | 100% | 2 giờ |
-| Tuyên | Vẽ sơ đồ kiến trúc tổng quan | 100% | 2 giờ |
-| Tuyên | Tìm hiểu IAM trong Learner Lab | 100% | 2 giờ |
-| Tuyên | Tìm hiểu và tạo S3 bucket | 100% | 2 giờ |
-| Tuyên | Kiểm tra bảo mật S3 | 100% | 2 giờ |
-| Tuyên | Tạo Security Group cho EC2/Aurora | 100% | 2 giờ |
-| Tuyên | Xây dựng quy tắc Tag và gắn Tag | 100% | 2 giờ |
-| Tuyên | Tìm hiểu về downtime plan | 100% | 2 giờ |
+| Thư | Nghiên cứu VPC, networking và migration strategy; tạo VPC, 3 subnet, Internet Gateway và route tables. | 100% | 9 giờ |
+| Tuyên | Vẽ sơ đồ kiến trúc; tìm hiểu IAM, downtime plan; tạo và kiểm tra bảo mật S3, Security Group và quy tắc Tag. | 100% | 9 giờ |
 ## 3. Kế hoạch tuần 2
 
-| Thành viên | Công việc |
+| Thành viên | Công việc dự kiến |
 | --- | --- |
-| Thư | Tạo EC2 (gp3, LabInstanceProfile, migration-ec2-sg) |
-| Thư | Cài đặt MySQL 8.0 trên EC2 |
-| Thư | Nạp CSDL mẫu Sakila |
-| Thư | Viết script mysqldump và đẩy bản dump lên S3 |
-| Thư | Kiểm thử MySQL nguồn và kết nối SSH |
-| Tuyên | Tạo DB subnet group và parameter group |
-| Tuyên | Tạo Aurora MySQL cluster (db.t3.medium) |
-| Tuyên | Restore bản dump từ S3 vào Aurora |
-| Tuyên | Đối chiếu số dòng giữa nguồn và Aurora |
-| Tuyên | Rà soát script do AI sinh và kiểm thử kết nối 3306 |
+| Thư | Tạo EC2; cài đặt MySQL 8.0; nạp CSDL Sakila; tạo script mysqldump, đẩy bản dump lên S3 và kiểm thử kết nối SSH. |
+| Tuyên | Tạo DB subnet group, parameter group và Aurora MySQL cluster; restore dữ liệu từ S3; đối chiếu số dòng và kiểm thử kết nối 3306. |
