@@ -12,6 +12,8 @@ Sinh viên thực hiện:
 | --- | --- |
 | Nguyễn Ngọc Minh Thư | 24110347 |
 | Trần Ngọc Tuyên | 24110373 |
+
+Link Github: https://github.com/tranngoctuyen019-creator/mysql-to-aurora-migration.git
 ## 1. Mục tiêu và kiến trúc hệ thống
 
 Tuần 1 gồm tìm hiểu kiến thức, thiết kế kiến trúc, vẽ sơ đồ và dựng hạ tầng nền tảng: 1 VPC, 3 subnet, 1 Internet Gateway, 2 route table, 2 Security Group, 1 S3 bucket, tất cả gắn tag Project và Owner. Hạ tầng được tạo bằng AWS Management Console; chưa tạo EC2 và Aurora nên chi phí gần như bằng 0.
