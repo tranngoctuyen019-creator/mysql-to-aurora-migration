@@ -49,8 +49,8 @@ Ghi chú: việc chạy lại Rollback Plan do Thư thực hiện vì thao tác 
 
 |Lần chạy|Cách làm|Downtime|Minh chứng|
 |-|-|-|-|
-|1|Script, cutover offline (dump và restore)|… giây|[21 Downtime Plan bang script.jpg](https://github.com/tranngoctuyen019-creator/mysql-to-aurora-migration/blob/e9db353f3fb2a57e2aec7c6c43400d047ed1c366/MinhChung/week%203/21%20Downtime%20Plan%20bang%20script.jpg)|
-|2|Script, replication rồi cutover|… giây|[23 Cutover gan zero downtime.jpg](https://github.com/tranngoctuyen019-creator/mysql-to-aurora-migration/blob/e9db353f3fb2a57e2aec7c6c43400d047ed1c366/MinhChung/week%203/23%20Cutover%20gan%20zero%20downtime.jpg)|
+|1|Script, cutover offline (dump và restore)|12 giây|[21 Downtime Plan bang script.jpg](https://github.com/tranngoctuyen019-creator/mysql-to-aurora-migration/blob/e9db353f3fb2a57e2aec7c6c43400d047ed1c366/MinhChung/week%203/21%20Downtime%20Plan%20bang%20script.jpg)|
+|2|Script, replication rồi cutover|2 giây|[23 Cutover gan zero downtime.jpg](https://github.com/tranngoctuyen019-creator/mysql-to-aurora-migration/blob/e9db353f3fb2a57e2aec7c6c43400d047ed1c366/MinhChung/week%203/23%20Cutover%20gan%20zero%20downtime.jpg)|
 
 ## 3\. Kế hoạch tuần 4
 
